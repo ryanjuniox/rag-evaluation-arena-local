@@ -1,0 +1,8 @@
+# Ignore everything
+.appsec
+.claude
+.kiro
+.appsec-guard.yml
+
+# Except this file
+!.gitignore
